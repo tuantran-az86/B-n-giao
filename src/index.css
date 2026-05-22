@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-jt-red: #E60012;
+  --color-jt-red-hover: #C5000F;
+  --color-jt-green: #00AA4F;
+  --color-jt-green-hover: #00883F;
+}
+
+/* Custom styling to ensure inputs are non-zooming on Safari iOS (>=16px font-size) */
+input, select, textarea {
+  font-size: 16px !important;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* Row Flash Highlight Transitions */
+@keyframes flashRed {
+  0% { background-color: rgba(230, 0, 18, 0.25); }
+  100% { background-color: transparent; }
+}
+.animate-flash-red {
+  animation: flashRed 1.8s cubic-bezier(0.1, 0.9, 0.2, 1) forwards;
+}
+
+@keyframes flashGreen {
+  0% { background-color: rgba(16, 185, 129, 0.25); }
+  100% { background-color: transparent; }
+}
+.animate-flash-green {
+  animation: flashGreen 1.8s cubic-bezier(0.1, 0.9, 0.2, 1) forwards;
+}
+
+/* Particle Confetti Burst Keyframes */
+@keyframes particle-burst {
+  0% {
+    transform: translate(-50%, -50%) translate(0, 0) scale(1) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) translate(var(--dx), var(--dy)) scale(0.3) rotate(var(--rot));
+    opacity: 0;
+  }
+}
+.particle-element {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  border-radius: 50%;
+  animation: particle-burst 1.5s cubic-bezier(0.1, 0.8, 0.15, 1) forwards;
+}
+
+@keyframes laserSweep {
+  0% { top: 2%; }
+  50% { top: 98%; }
+  100% { top: 2%; }
+}
+.animate-laser-sweep {
+  animation: laserSweep 2.5s ease-in-out infinite;
+}
+
+

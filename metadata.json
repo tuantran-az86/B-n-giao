@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Kiểm kho J&T",
+  "description": "Hệ thống quản lý kiểm kho, quét mã vạch và bàn giao đơn hàng J&T chuyên nghiệp cho thiết bị di động.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
