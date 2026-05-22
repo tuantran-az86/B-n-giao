@@ -17,6 +17,7 @@
     "@zxing/library": "^0.19.3",
     "dotenv": "^17.2.3",
     "express": "^4.21.2",
+    "html5-qrcode": "^2.3.8",
     "lucide-react": "^0.546.0",
     "motion": "^12.40.0",
     "react": "^19.0.1",
